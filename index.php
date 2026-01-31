@@ -46,6 +46,22 @@
             </div>
 
             <div class="data_input" id="data_input_comment">
+                <label for="comment"> 緯度 </label>
+                <input type="text" name="ido" placeholder="緯度 0-90">
+            </div>
+
+                        <div class="data_input" id="data_input_comment">
+                <label for="comment"> 経度 </label>
+                <input type="text" name="keido" placeholder="経度 0-180">
+            </div>
+
+             <div class="data_input" id="data_input_comment">
+                <label for="comment"> 名前 </label>
+                <input type="text" name="name" placeholder="場所の名前">
+            </div>
+
+
+            <div class="data_input" id="data_input_comment">
                 <label for="comment"> コメント </label>
                 <input type="text" name="comment" placeholder="出演番組名や記事名、思ったことなど">
             </div>

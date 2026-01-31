@@ -9,9 +9,9 @@ $url = $_POST['url'];
 $comment = $_POST['comment'];
 //<form> に enctype="multipart/form-data" がないとエラーになる。ファイルアップロードでは、formタグに 必須 でこれを指定しないと$_FILES 自体が空になります。
 $img_name=$_FILES['img']['name'];
-$ido = 46.888190501495465;
-$keido = 142.05889300327456;
-$name = 'Ise Farm';
+$ido = $_POST['ido'];
+$keido = $_POST['keido'];
+$name = $_POST['name'];
 $visit = false;
 $trip_date = "20291215";
 
@@ -21,8 +21,8 @@ $trip_date = "20291215";
 
 
 //config.phpを呼び出す
-require_once('../../config.php'); //さくらにあげるときはこっち
-// require_once('config.php');
+//////////////////require_once('../../config.php'); //さくらにあげるときはこっち
+require_once('config.php');
 
 //2. DB接続します
 //tryは頑張ってやってみて、ダメだったらcatchして終了させます
