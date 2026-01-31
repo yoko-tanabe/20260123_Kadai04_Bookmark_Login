@@ -77,7 +77,7 @@ if ($status == false) {
       ];
   
   }
-  // var_dump($locations);
+  var_dump($locations);
 }
 
 ?>
@@ -199,7 +199,7 @@ let alerted = false;
       console.log(loc.name, distance);
 
       if (distance <= 1500 && !alerted) {
-        alert(`${loc.name} のエリアに入りました！`);
+        alert(`OSHIの気配に近づきました！　${loc.name} のエリアに入りました！`);
         alerted = true;
       }
     });
