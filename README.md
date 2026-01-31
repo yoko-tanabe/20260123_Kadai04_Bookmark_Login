@@ -1,57 +1,43 @@
 # ①課題名
-推しのロケ地等を記載する為のメモです
+OSHI NO IRU BASYO
+<img width="1432" height="833" alt="スクリーンショット 2026-01-31 19 49 08" src="https://github.com/user-attachments/assets/8f2b8074-cdb9-470c-9df5-e87ed9750e5e" />
+
 
 ## ②課題内容（どんな作品か）
--Google MapのURLにコメントをつけて残せるようにしました
+ー　推しのロケ地等を記録し、マップに表示します
+ー　自分の現在地がロケ地に近づいたら、OSHIの気配に近づいたというアラートが出てくることで、日々の日常においてOSHIの気配を感じることができます
+ー　ロケ地巡りをするほどではないけど、緩く推し活をしたいという人向けです
 
 ## ③アプリのデプロイURL
 https://taco-onigiri.sakura.ne.jp/PHP_Kadai03_Bookmark_UD/index.php
 
 ## ④アプリのログイン用IDまたはPassword（ある場合）
-- ID: 〇〇〇〇〇〇〇〇
-- PW: 〇〇〇〇〇〇〇〇
+- ID: test1
+- PW: test1
 
 ## ⑤工夫した点・こだわった点
 - DBのログイン情報をwww外に配置しました
-- 
+- 管理者権限では登録地の削除ができますが、一般権限では登録地の削除ができないようにしました
+- 登録した情報をマップに表示できるようにしました（前回の課題からのトライしたかった点の回収）
 
 ## ⑥難しかった点・次回トライしたいこと（又は機能）
-- Mapに表示できるようにしたい
--Leafjsで、マップにピン表示ができるようにはしてあるが、アプリと組み込みをする時間がなかったので、今回は割愛する
+- URLを入力すると、Google MAP APIから緯度・経度をとりたかったが、時間がなかったため、今回は手動で登録データを作った
+- Alertの上げ方を、本当はもっと工夫したかったです。
+- Alertの文章をランダムに変えたいです
 
 ## ⑦フリー項目（感想、シェアしたいこと等なんでも）
 - [感想]
-年始から非常に忙しく時間がなかなか取れずに苦戦しましたが作りたいものは明確なので、次回のレビュー会までにブラッシュアップしたいと思っています
-隠れコマンド的に/map.phpで地図表示ができるようになっています
-あとは情報を追加したいと思っています
-
-また、年明けからLLMを活用しはじめ、勉強効率が上がりました
-小さな疑問もすぐに解決できるので、非常に強力なバディーとして動いてくれていると実感しています
+やりたかったことが大体実装できてよかったです
+leaflet.jsへのピンの配置は、とりあえず動いていますが詳細が理解できていない部分もあるため、後ほどコードを読み込んで理解したいと思います
 
 - [参考記事]
-leaflet jsは地図読み込みようのライブラリ
+Session
 
-以下がとても詳しい
+ドメイン単位で管理される単位で管理される
 
-https://qiita.com/macole/items/9bdecdaf950b7fdc196a
+https://www.projectgroup.info/tips/php/comm_0010.html
 
-https://zenn.dev/sweflo/articles/8c34c081cb764c
-
-navigatorがbrowser自信を示すオブジェクト
-
-https://segakuin.com/javascript/navigator/
-
-https://atmarkit.itmedia.co.jp/ait/articles/1107/14/news119.html
-
-https://chatgpt.com/s/t_69668a5261548191b9c7f79b3901e50a
-
-**結論から言うと、W3C仕様書で書かれている「Attribute」は、JavaScript実装では「プロパティ」として表現されます。**
-
-これは
-
-**仕様（IDL）と言語（JavaScript）のレイヤーの違い**
-
-https://chatgpt.com/s/t_69668a97a1ec81918cc0bcf942518a3a
+https://teratail.com/questions/jjr1p6xe63ywk1
 
 
-https://chatgpt.com/s/t_69726c2921548191bd91fb100c24d6c4
+
