@@ -77,7 +77,7 @@ if ($status == false) {
       ];
   
   }
-  var_dump($locations);
+  // var_dump($locations);
 }
 
 ?>
